@@ -1,0 +1,14 @@
+C:\IT3212_Lab1_nguyenhangiang_20233801\Lab1_ConsoleBasic\Lab1_ConsoleBasic\bin\Debug\net10.0\Lab1_ConsoleBasic.exe
+C:\IT3212_Lab1_nguyenhangiang_20233801\Lab1_ConsoleBasic\Lab1_ConsoleBasic\bin\Debug\net10.0\Lab1_ConsoleBasic.deps.json
+C:\IT3212_Lab1_nguyenhangiang_20233801\Lab1_ConsoleBasic\Lab1_ConsoleBasic\bin\Debug\net10.0\Lab1_ConsoleBasic.runtimeconfig.json
+C:\IT3212_Lab1_nguyenhangiang_20233801\Lab1_ConsoleBasic\Lab1_ConsoleBasic\bin\Debug\net10.0\Lab1_ConsoleBasic.dll
+C:\IT3212_Lab1_nguyenhangiang_20233801\Lab1_ConsoleBasic\Lab1_ConsoleBasic\bin\Debug\net10.0\Lab1_ConsoleBasic.pdb
+C:\IT3212_Lab1_nguyenhangiang_20233801\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net10.0\Lab1_ConsoleBasic.GeneratedMSBuildEditorConfig.editorconfig
+C:\IT3212_Lab1_nguyenhangiang_20233801\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net10.0\Lab1_ConsoleBasic.AssemblyInfoInputs.cache
+C:\IT3212_Lab1_nguyenhangiang_20233801\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net10.0\Lab1_ConsoleBasic.AssemblyInfo.cs
+C:\IT3212_Lab1_nguyenhangiang_20233801\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net10.0\Lab1_ConsoleBasic.csproj.CoreCompileInputs.cache
+C:\IT3212_Lab1_nguyenhangiang_20233801\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net10.0\Lab1_ConsoleBasic.dll
+C:\IT3212_Lab1_nguyenhangiang_20233801\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net10.0\refint\Lab1_ConsoleBasic.dll
+C:\IT3212_Lab1_nguyenhangiang_20233801\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net10.0\Lab1_ConsoleBasic.pdb
+C:\IT3212_Lab1_nguyenhangiang_20233801\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net10.0\Lab1_ConsoleBasic.genruntimeconfig.cache
+C:\IT3212_Lab1_nguyenhangiang_20233801\Lab1_ConsoleBasic\Lab1_ConsoleBasic\obj\Debug\net10.0\ref\Lab1_ConsoleBasic.dll

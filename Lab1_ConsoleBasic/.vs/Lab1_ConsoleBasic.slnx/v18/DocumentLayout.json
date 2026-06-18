@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\IT3212_Lab1_nguyenhangiang_20233801\\Lab1_ConsoleBasic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{11D0D7A9-0928-4636-C676-71B0E1E3F725}|Lab1_ConsoleBasic\\Lab1_ConsoleBasic.csproj|c:\\it3212_lab1_nguyenhangiang_20233801\\lab1_consolebasic\\lab1_consolebasic\\program .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11D0D7A9-0928-4636-C676-71B0E1E3F725}|Lab1_ConsoleBasic\\Lab1_ConsoleBasic.csproj|solutionrelative:lab1_consolebasic\\program .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D0D7A9-0928-4636-C676-71B0E1E3F725}|Lab1_ConsoleBasic\\Lab1_ConsoleBasic.csproj|c:\\it3212_lab1_nguyenhangiang_20233801\\lab1_consolebasic\\lab1_consolebasic\\lab1_consolebasic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{11D0D7A9-0928-4636-C676-71B0E1E3F725}|Lab1_ConsoleBasic\\Lab1_ConsoleBasic.csproj|solutionrelative:lab1_consolebasic\\lab1_consolebasic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program .cs",
+              "DocumentMoniker": "C:\\IT3212_Lab1_nguyenhangiang_20233801\\Lab1_ConsoleBasic\\Lab1_ConsoleBasic\\Program .cs",
+              "RelativeDocumentMoniker": "Lab1_ConsoleBasic\\Program .cs",
+              "ToolTip": "C:\\IT3212_Lab1_nguyenhangiang_20233801\\Lab1_ConsoleBasic\\Lab1_ConsoleBasic\\Program .cs",
+              "RelativeToolTip": "Lab1_ConsoleBasic\\Program .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T18:04:02.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lab1_ConsoleBasic.csproj",
+              "DocumentMoniker": "C:\\IT3212_Lab1_nguyenhangiang_20233801\\Lab1_ConsoleBasic\\Lab1_ConsoleBasic\\Lab1_ConsoleBasic.csproj",
+              "RelativeDocumentMoniker": "Lab1_ConsoleBasic\\Lab1_ConsoleBasic.csproj",
+              "ToolTip": "C:\\IT3212_Lab1_nguyenhangiang_20233801\\Lab1_ConsoleBasic\\Lab1_ConsoleBasic\\Lab1_ConsoleBasic.csproj",
+              "RelativeToolTip": "Lab1_ConsoleBasic\\Lab1_ConsoleBasic.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-18T17:36:25.44Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
